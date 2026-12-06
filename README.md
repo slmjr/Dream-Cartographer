@@ -4,6 +4,11 @@ Dream Cartographer is a private-first, single-file dream journal and visual atla
 
 **[Use it online](https://slmjr.github.io/Dream-Cartographer/)** · **[Download the single HTML file](https://github.com/slmjr/Dream-Cartographer/releases/latest/download/index.html)**
 
+![Dream Cartographer mapping a sample dream as a constellation](docs/screenshot.png)
+
+*Screenshot of the running app with sample content.*
+
+
 ## What it does
 
 - Builds a **Private local map** entirely in the browser, so dream text does not leave the device.
@@ -48,6 +53,10 @@ Keep backups private: they can contain complete dream text and generated reflect
 ## Support
 
 Every feature remains free. If you find the project useful, optional donations are welcome through [Ko-fi](https://ko-fi.com/smjp53096). Donations do not unlock features or change the license.
+
+## How it was built
+
+Built by one developer in Japan, working with AI coding assistants (OpenAI Codex and Grok Bot agents). The ideas, scope and review are mine; the assistants wrote most of the code. It is plain HTML, CSS and JavaScript in the browser, with no backend, no account and no analytics, so everything stays on your device unless you choose an AI provider and add your own key.
 
 ## License
 
